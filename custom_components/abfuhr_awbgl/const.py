@@ -7,7 +7,7 @@ from typing import Final
 
 DOMAIN: Final = "abfuhr_awbgl"
 NAME: Final = "AWB Bergisch Gladbach Abfuhr"
-VERSION: Final = "0.1.1"
+VERSION: Final = "0.1.2"
 
 API_BASE_URL: Final = "https://aw-bgl2-abfallapp.regioit.de/abfall-app-aw-bgl2/rest"
 API_TIMEOUT_SECONDS: Final = 15
@@ -50,6 +50,10 @@ DEFAULT_SCAN_INTERVAL_HOURS: Final = 12
 MIN_SCAN_INTERVAL_HOURS: Final = 1
 MAX_SCAN_INTERVAL_HOURS: Final = 48
 DEFAULT_UPDATE_INTERVAL: Final = timedelta(hours=DEFAULT_SCAN_INTERVAL_HOURS)
+
+FRACTION_NAME_OVERRIDES: Final[dict[int, str]] = {
+    5: "Gelbe Tonne",
+}
 
 FRACTION_ICONS: Final[dict[int, str]] = {
     0: "mdi:trash-can",

@@ -44,7 +44,7 @@ async def test_setup_creates_sensors(hass, fake_client, config_entry) -> None:
     assert state.attributes["days_until"] == 1
     expected_weekday = WEEKDAYS_DE[(fake_client.today + timedelta(days=1)).weekday()]
     assert state.attributes["weekday"] == expected_weekday
-    assert state.attributes["fractions"] == ["Biomüll", "Gelber Sack / Tonne"]
+    assert state.attributes["fractions"] == ["Biomüll", "Gelbe Tonne"]
     assert state.attributes["street"] == "Musterstraße"
     assert state.attributes["plz"] == "12345"
     assert state.attributes["last_import"] == "01.01.2026 00:00:00"

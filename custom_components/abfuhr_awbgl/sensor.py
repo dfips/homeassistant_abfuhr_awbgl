@@ -201,7 +201,7 @@ async def async_setup_entry(
                 coordinator,
                 entry,
                 fraktion_id,
-                fraktion.name,
+                coordinator.fraction_name(fraktion_id),
             )
         )
 

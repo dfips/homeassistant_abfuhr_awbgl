@@ -45,6 +45,7 @@ async def test_coordinator_filters_and_sorts(hass, fake_client) -> None:
         5: fake_client.today + timedelta(days=1),
     }
     assert coordinator.fraction_name(3) == "Biomüll"
+    assert coordinator.fraction_name(5) == "Gelbe Tonne"
     assert coordinator.fraction_name(99) == "Fraktion 99"
 
     upcoming = coordinator.upcoming(2)

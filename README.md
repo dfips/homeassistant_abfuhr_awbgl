@@ -21,7 +21,7 @@ API-Schlüssel und ohne Anmeldung.
   - 4-wöchentlich, rote Tonne
   - 4-wöchentlich, grüne Tonne
   - Alle Varianten gleichzeitig
-- Weitere Abfallarten: Biomüll, Altpapier, Gelber Sack, Weihnachtsbaum
+- Weitere Abfallarten: Biomüll, Altpapier, Gelbe Tonne, Weihnachtsbaum
 - Konfiguration über die Home-Assistant-Oberfläche
 - Automatische Aktualisierung, standardmäßig alle 12 Stunden
 - Deutsche und englische Übersetzungen
@@ -62,7 +62,7 @@ Danach werden die Abfuhr-Einstellungen gewählt:
 | Einstellung | Bedeutung |
 | --- | --- |
 | Restmüll-Variante | Standard, 4-wöchentlich rot, 4-wöchentlich grün oder alle Varianten |
-| Weitere Abfallarten | Biomüll, Altpapier, Gelber Sack, Weihnachtsbaum |
+| Weitere Abfallarten | Biomüll, Altpapier, Gelbe Tonne, Weihnachtsbaum |
 | Aktualisierungsintervall | Standard 12 Stunden, einstellbar von 1 bis 48 Stunden |
 
 Bei „Alle Restmüll-Varianten“ werden die Termine aller drei Varianten

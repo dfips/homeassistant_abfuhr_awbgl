@@ -31,7 +31,7 @@ async def test_calendar_events(hass, fake_client, config_entry) -> None:
     assert event.start == fake_client.today + timedelta(days=1)
     assert event.end == fake_client.today + timedelta(days=2)
     assert "Biomüll" in event.summary
-    assert "Gelber Sack / Tonne" in event.summary
+    assert "Gelbe Tonne" in event.summary
 
     start = datetime.combine(fake_client.today, time.min, tzinfo=dt_util.UTC)
     end = start + timedelta(days=7)

@@ -9,6 +9,7 @@ import re
 
 from .api import AbfallApiClient, Ort, Strasse
 from .const import (
+    FRACTION_NAME_OVERRIDES,
     RESTMUELL_IDS,
     RESTMUELL_STANDARD,
     WEEKDAYS_DE,
@@ -189,6 +190,11 @@ async def async_resolve_street(
     if street is None:
         return None
     return ort, street
+
+
+def display_fraction_name(fraktion_id: int, name: str) -> str:
+    """Return the user-facing name for a waste type."""
+    return FRACTION_NAME_OVERRIDES.get(fraktion_id, name)
 
 
 def selected_fraction_ids(

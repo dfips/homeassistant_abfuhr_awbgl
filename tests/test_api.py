@@ -18,6 +18,7 @@ from custom_components.abfuhr_awbgl.const import (
     RESTMUELL_STANDARD,
 )
 from custom_components.abfuhr_awbgl.util import (
+    display_fraction_name,
     find_street_matches,
     normalize_street_name,
     resolve_street_from_list,
@@ -177,6 +178,12 @@ def test_parse_strasse() -> None:
     assert street.name == "Musterstraße"
     assert street.static_id == "synthetic-static-id"
     assert street.hausnummern[0].nr == "1"
+
+
+def test_display_fraction_name_overrides_five() -> None:
+    """Fraction 5 is always shown as Gelbe Tonne."""
+    assert display_fraction_name(5, "API-Altname") == "Gelbe Tonne"
+    assert display_fraction_name(3, "Biomüll") == "Biomüll"
 
 
 def test_parse_fraktion() -> None:

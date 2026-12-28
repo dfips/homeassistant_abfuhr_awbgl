@@ -25,6 +25,7 @@ from .api import (
     Termin,
 )
 from .const import DOMAIN
+from .util import display_fraction_name
 
 _LOGGER = logging.getLogger(__name__)
 
@@ -172,4 +173,6 @@ class AbfuhrCoordinator(DataUpdateCoordinator[AbfuhrData]):
         if not self.data:
             return f"Fraktion {fraktion_id}"
         fraktion = self.data.fraktionen.get(fraktion_id)
-        return fraktion.name if fraktion else f"Fraktion {fraktion_id}"
+        if fraktion is None:
+            return f"Fraktion {fraktion_id}"
+        return display_fraction_name(fraktion_id, fraktion.name)

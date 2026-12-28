@@ -111,7 +111,7 @@ class FakeAbfallApiClient:
             Fraktion(2, "Restmüll 4W grün", 7, "706E6F"),
             Fraktion(3, "Biomüll", 10, "9f661f"),
             Fraktion(4, "Altpapier", 11, "2f4a8d"),
-            Fraktion(5, "Gelber Sack / Tonne", 4, "f3c70e"),
+            Fraktion(5, "Gelbe Tonne", 4, "f3c70e"),
             Fraktion(6, "Weihnachtsbaum", 14, "66b42c"),
         ]
         self.termine = [

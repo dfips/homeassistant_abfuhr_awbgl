@@ -32,7 +32,11 @@ from .const import (
     RESTMUELL_OPTIONS,
     RESTMUELL_STANDARD,
 )
-from .util import find_street_matches, format_street_label
+from .util import (
+    display_fraction_name,
+    find_street_matches,
+    format_street_label,
+)
 
 _RESTMUELL_IDS = frozenset({0, 1, 2})
 
@@ -65,7 +69,10 @@ def _extra_selector(fraktionen: list[Fraktion]) -> selector.SelectSelector:
     return selector.SelectSelector(
         selector.SelectSelectorConfig(
             options=[
-                selector.SelectOptionDict(value=str(fraktion.id), label=fraktion.name)
+                selector.SelectOptionDict(
+                    value=str(fraktion.id),
+                    label=display_fraction_name(fraktion.id, fraktion.name),
+                )
                 for fraktion in fraktionen
                 if fraktion.id not in _RESTMUELL_IDS
             ],
